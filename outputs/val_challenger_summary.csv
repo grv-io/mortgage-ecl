@@ -1,0 +1,4 @@
+,value
+spearman_rank_correlation,0.9323529411764706
+cohort_mae_logistic,0.0015888836532376195
+cohort_mae_xgboost,0.0006481957182985715
